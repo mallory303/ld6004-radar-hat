@@ -1,0 +1,8 @@
+# Secrets — never commit real values
+secrets.yaml
+venv/
+.esphome/
+.pio/
+*.bin
+*.elf
+__pycache__/
